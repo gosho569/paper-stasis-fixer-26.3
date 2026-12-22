@@ -4,6 +4,7 @@ A Paper plugin that makes wireless (fishing rod) stasis chambers work on Paper 2
 
 When your bobber lands on a pressure plate, the plugin puts an invisible armor stand there, so the plate stays pressed after you walk away or log off. Use your rod again, from anywhere, and the plate is released: the trapdoor closes and your ender pearl brings you back.
 
+![Casting the rod on the plate, throwing a pearl, walking far away and coming back with the rod](stasis.gif)
 
 ## Install
 
