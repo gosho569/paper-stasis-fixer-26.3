@@ -1,0 +1,6 @@
+name: Paper_Stasis_Fixer
+version: '1.0.2-26.3'
+main: com.stasis.plugin.StasisPlugin
+api-version: '26.3'
+description: Spawns an invisible entity where your fishing bobber lands to keep pressure plates powered
+authors: [StasisPlugin]
